@@ -6,7 +6,7 @@
 * [Technologie](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie)
 
 **Uruchamianie**
-* [Technologie](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie)
+* [Docker](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie)
 
 **API**
 
