@@ -1,0 +1,1 @@
+![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/graph.png)
