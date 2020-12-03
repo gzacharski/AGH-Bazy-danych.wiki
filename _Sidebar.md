@@ -4,6 +4,7 @@
 **O projekcie**
 * [Uczestnicy](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Uczestnicy)
 * [Technologie](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie)
+* [Baza danych](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Schemat-bazy-danych)
 
 **Uruchamianie**
 * [Docker](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Docker)
