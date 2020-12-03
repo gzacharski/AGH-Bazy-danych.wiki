@@ -1,0 +1,1 @@
+1. Należy pobrać program [Postman](https://www.postman.com/downloads/)
