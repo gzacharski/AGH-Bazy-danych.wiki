@@ -33,3 +33,33 @@
 |`POST` | `localhost:3000/api/products` | Create **Product**. In request body specify key-value pairs in JSON format.|
 |`PUT` | `localhost:3000/api/products/:id` | Update **Product** with id. In request body specify key-value pairs in JSON format.|
 |`DELETE` | `localhost:3000/api/products/:id` | Remove **Product** with id from database |
+
+## Order
+| Method | URL | Description |
+| --- | --- | --- |
+|`GET` | `localhost:3000/api/Orders` | Get all **Orders**|
+|`GET` | `localhost:3000/api/Orders/:id` | Get **Order** with specified id |
+|`POST` | `localhost:3000/api/Orders` | Create **Order**. In request body specify key-value pairs in JSON format.|
+|`PUT` | `localhost:3000/api/Orders/:id` | Update **Order** with id. In request body specify key-value pairs in JSON format.|
+|`DELETE` | `localhost:3000/api/Orders/:id` | Remove **Order** with id from database |
+
+## Employee
+| Method | URL | Description |
+| --- | --- | --- |
+|`GET` | `localhost:3000/api/employees` | Get all **employees**|
+|`GET` | `localhost:3000/api/employees/:id` | Get **Employee** with specified id |
+|`POST` | `localhost:3000/api/employees` | Create **Employee**. In request body specify key-value pairs in JSON format.|
+|`PUT` | `localhost:3000/api/employees/:id` | Update **Employee** with id. In request body specify key-value pairs in JSON format.|
+|`DELETE` | `localhost:3000/api/employees/:id` | Remove **Employee** with id from database |
+
+## Category
+| Method | URL | Description |
+| --- | --- | --- |
+|`GET` | `localhost:3000/api/categories` | Get all **categories**|
+|`GET` | `localhost:3000/api/categories/:id` | Get **Category** with specified id |
+|`POST` | `localhost:3000/api/categories` | Create **Category**. In request body specify key-value pairs in JSON format.|
+|`PUT` | `localhost:3000/api/categories/:id` | Update **Category** with id. In request body specify key-value pairs in JSON format.|
+|`DELETE` | `localhost:3000/api/categories/:id` | Remove **Category** with id from database |
+
+
+
