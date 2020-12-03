@@ -38,10 +38,10 @@
 | Method | URL | Description | Status |
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/Orders` | Get all **Orders**| Done |
-|`GET` | `localhost:3000/api/Orders/:id` | Get **Order** with specified id | Done |
-|`POST` | `localhost:3000/api/Orders` | Create **Order**. In request body specify key-value pairs in JSON format.| Done |
-|`PUT` | `localhost:3000/api/Orders/:id` | Update **Order** with id. In request body specify key-value pairs in JSON format.| Done |
-|`DELETE` | `localhost:3000/api/Orders/:id` | Remove **Order** with id from database | Done |
+|`GET` | `localhost:3000/api/Orders/:id` | Get **Order** with specified id | In progress |
+|`POST` | `localhost:3000/api/Orders` | Create **Order**. In request body specify key-value pairs in JSON format.| In progress |
+|`PUT` | `localhost:3000/api/Orders/:id` | Update **Order** with id. In request body specify key-value pairs in JSON format.| In progress |
+|`DELETE` | `localhost:3000/api/Orders/:id` | Remove **Order** with id from database | In progress |
 
 ## Employee
 | Method | URL | Description | Status |
