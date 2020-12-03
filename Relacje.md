@@ -1,6 +1,6 @@
 ## Relations
 | Method | URL | Description | Status
-| --- | --- | --- |
+| --- | --- | --- | --- |
 |`POST` | `localhost:3000/api/orders/:order/customers/:customer` | Create **Ordered By** relation between Order and Customer.| In progress
 |`GET` | `localhost:3000/api/suppliers/products` | Get all Suppliers and Products with relationship.|
 |`GET` | `localhost:3000/api/suppliers/:supplier/products/:product` | Get relationship between Supplier and Product.|  In progress
