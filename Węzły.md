@@ -16,6 +16,15 @@
 |`PUT` | `localhost:3000/api/suppliers/:id` | Update **Supplier** with id. In request body specify key-value pairs in JSON format.|
 |`DELETE` | `localhost:3000/api/suppliers/:id` | Remove **Supplier** with id from database |
 
+## Shipper
+| Method | URL | Description |
+| --- | --- | --- |
+|`GET` | `localhost:3000/api/shippers` | Get all **shippers**|
+|`GET` | `localhost:3000/api/shippers/:id` | Get **Shipper** with specified id |
+|`POST` | `localhost:3000/api/shippers` | Create **Shipper**. In request body specify key-value pairs in JSON format.|
+|`PUT` | `localhost:3000/api/shippers/:id` | Update **Shipper** with id. In request body specify key-value pairs in JSON format.|
+|`DELETE` | `localhost:3000/api/shippers/:id` | Remove **Shipper** with id from database |
+
 ## Product
 | Method | URL | Description |
 | --- | --- | --- |
