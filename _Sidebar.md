@@ -8,6 +8,7 @@
 
 **Uruchamianie**
 * [Docker](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Docker)
+* [Postman](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Postman)
 
 **API**
 * [Operacje CRUD dla węzłów](https://github.com/gzacharski/AGH-Bazy-danych/wiki/W%C4%99z%C5%82y)
