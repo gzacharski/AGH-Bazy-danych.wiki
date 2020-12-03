@@ -4,3 +4,7 @@ Projekt jest realizowany w ramach przedmiotu **Bazy danych** na kierunku **Infor
 ## Cel projektu
 Celem projektu jest zaimplementowanie systemu realizującego wybrane podstawowe operacje w przykładowej bazie Northwind w wybranej [technologii](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie).
 
+## Do zrealizowania
+* Operacje CRUD na wybranych tabelach
+* Operacje składania zamówień na produkty
+* Operacje wyszukiwania informacji i raportowania 
