@@ -1,0 +1,17 @@
+## Customer
+| Method | URL | Description |
+| --- | --- | --- |
+|`GET` | `localhost:3000/api/customers` | Get all **Customers**|
+|`GET` | `localhost:3000/api/customers/:id` | Get **Customer** with specified id |
+|`POST` | `localhost:3000/api/customers` | Create **Customer**. In request body specify key-value pairs in JSON format.|
+|`PUT` | `localhost:3000/api/customers/:id` | Update **Customer** with id. In request body specify key-value pairs in JSON format.|
+|`DELETE` | `localhost:3000/api/customers/:id` | Remove **Customer** with id from database |
+
+## Supplier
+| Method | URL | Description |
+| --- | --- | --- |
+|`GET` | `localhost:3000/api/suppliers` | Get all **suppliers**|
+|`GET` | `localhost:3000/api/suppliers/:id` | Get **Supplier** with specified id |
+|`POST` | `localhost:3000/api/suppliers` | Create **Supplier**. In request body specify key-value pairs in JSON format.|
+|`PUT` | `localhost:3000/api/suppliers/:id` | Update **Supplier** with id. In request body specify key-value pairs in JSON format.|
+|`DELETE` | `localhost:3000/api/suppliers/:id` | Remove **Supplier** with id from database |
