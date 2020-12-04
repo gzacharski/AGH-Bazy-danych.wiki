@@ -8,7 +8,7 @@
 
 **Uruchamianie i testowanie**
 * [Uruchamianie](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Uruchamianie)
-* [Testowanie w Postmanie)](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Postman)
+* [Testowanie w Postmanie](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Postman)
 * [Testowanie automatyczne](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Testy)
 
 **API**
