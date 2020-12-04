@@ -6,7 +6,7 @@
 * [Technologie](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie)
 * [Baza danych](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Schemat-bazy-danych)
 
-**Uruchamianie**
+**Uruchamianie i testowanie**
 * [Docker](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Docker)
 * [Postman](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Postman)
 
