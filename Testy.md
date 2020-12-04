@@ -2,5 +2,5 @@
 
 1. Uruchomienie testów
   ```shell script
-  node test
+  npm test
   ```
