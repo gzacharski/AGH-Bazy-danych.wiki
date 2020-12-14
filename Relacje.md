@@ -14,3 +14,6 @@
 |`GET` | `localhost:3000/api/products/:id/categories` | Get Categories assigned to the Product.|  Done
 |`GET` | `localhost:3000/api/category/:id/products` | Get Products which Belong to category.|  Done
 |`POST` | `localhost:3000/api/products/:product/categories/:category` | Create **Belongs To** relationship between Product and Category.| Done
+|`GET` | `localhost:3000/api/orders/:id/products` | Get Products contained in the Order.|  In progress
+|`GET` | `localhost:3000/api/products/:id/orders` | Get Orders which contain the Product.|  In progress
+|`POST` | `localhost:3000/api/orders/:order/products/:product` | Create **Contains** relationship between Order and Product.| In progress
