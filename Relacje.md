@@ -15,15 +15,17 @@
 ## Supplies
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
+|`GET` | `localhost:3000/api/suppliers/products/all` | Get all **Supplies** relationships.|  Done
+|`GET` | `localhost:3000//api/suppliers/:supplier/products/:product` | Get **Supplies** relationships between specific Supplier and Product.|  Done
 |`GET` | `localhost:3000/api/suppliers/:id/products` | Get Products supplied by Supplier.|  Done
 |`GET` | `localhost:3000//api/products/:id/suppliers` | Get Suppliers which supplies Product.|  Done
 |`POST` | `localhost:3000/api/suppliers/:supplier/products/:product` | Create **Supplies** relationship between Supplier and Product.| Done
 |`PUT` | `localhost:3000/api/suppliers/:supplier/products/:product` | Update **Supplies** relationship between Supplier and Product.|
-|`DELETE` | `localhost:3000/api/suppliers/:supplier/products/:product` | Delete relationship **Supplies** between Supplier and Product.|
+|`DELETE` | `localhost:3000/api/suppliers/:supplier/products/:product` | Delete relationship **Supplies** between Supplier and Product.| Done
 ## Belongs To
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
-|`GET` | `localhost:3000/api/products/categories/alll` | Get all **Belongs To** relationships.|  Done
+|`GET` | `localhost:3000/api/products/categories/all` | Get all **Belongs To** relationships.|  Done
 |`GET` | `localhost:3000/api/products/:product/categories/:category` | Get **Belongs To** relationships between specific Product and Category.|  Done
 |`GET` | `localhost:3000/api/products/:id/categories` | Get Categories assigned to the Product.|  Done
 |`GET` | `localhost:3000/api/category/:id/products` | Get Products which Belong to category.|  Done
