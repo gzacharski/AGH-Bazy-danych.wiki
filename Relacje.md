@@ -3,20 +3,32 @@
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/suppliers/products` | Get all Suppliers and Products with relationship.|
 |`GET` | `localhost:3000/api/suppliers/:supplier/products/:product` | Get relationship between Supplier and Product.|
+## Ordered By
+| Method | URL | Description | Status
+| --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/orders/customers/all` | Get **Ordered By** relationships.|  Done
 |`GET` | `localhost:3000/api/orders/:order/customers/:customer` | Get **Ordered By** relationships between specific Order and Customer.|  Done
 |`GET` | `localhost:3000/api/orders/:id/customers` | Get Cutomers who order the Order.|  Done
 |`GET` | `localhost:3000/api/customers/:id/orders` | Get Orders ordered by the Customer.|  Done
 |`POST` | `localhost:3000/api/orders/:order/customers/:customer` | Create **Ordered By** relationships between Order and Customer.| Done
 |`DELETE` | `localhost:3000/api/orders/:order/customers/:customer` | Delete all **Ordered By** relationships between Order and Customer.| Done
+## Supplies
+| Method | URL | Description | Status
+| --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/suppliers/:id/products` | Get Products supplied by Supplier.|  Done
 |`GET` | `localhost:3000//api/products/:id/suppliers` | Get Suppliers which supplies Product.|  Done
 |`POST` | `localhost:3000/api/suppliers/:supplier/products/:product` | Create **Supplies** relationship between Supplier and Product.| Done
 |`PUT` | `localhost:3000/api/suppliers/:supplier/products/:product` | Update **Supplies** relationship between Supplier and Product.|
 |`DELETE` | `localhost:3000/api/suppliers/:supplier/products/:product` | Delete relationship **Supplies** between Supplier and Product.|
+## Belongs To
+| Method | URL | Description | Status
+| --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/products/:id/categories` | Get Categories assigned to the Product.|  Done
 |`GET` | `localhost:3000/api/category/:id/products` | Get Products which Belong to category.|  Done
 |`POST` | `localhost:3000/api/products/:product/categories/:category` | Create **Belongs To** relationship between Product and Category.| Done
+## Contains
+| Method | URL | Description | Status
+| --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/orders/products/all` | Get all **Contains** relationships.|  Done
 |`GET` | `localhost:3000/api/orders/products/:id` | Get **Contains** relationship by ID.|  Done
 |`GET` | `localhost:3000/api/orders/:order/products/:product` | Get **Contains** relationships between specific Order and Product.|  Done
