@@ -23,9 +23,12 @@
 ## Belongs To
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
+|`GET` | `localhost:3000/api/products/categories/alll` | Get all **Belongs To** relationships.|  Done
+|`GET` | `localhost:3000/api/products/:product/categories/:category` | Get **Belongs To** relationships between specific Product and Category.|  Done
 |`GET` | `localhost:3000/api/products/:id/categories` | Get Categories assigned to the Product.|  Done
 |`GET` | `localhost:3000/api/category/:id/products` | Get Products which Belong to category.|  Done
 |`POST` | `localhost:3000/api/products/:product/categories/:category` | Create **Belongs To** relationship between Product and Category.| Done
+|`DELETE` | `localhost:3000/api/orders/:order/products/:product` | Delete **Belongs To** relationship between Product and Category.| Done
 ## Contains
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
