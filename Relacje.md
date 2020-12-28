@@ -3,9 +3,12 @@
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/suppliers/products` | Get all Suppliers and Products with relationship.|
 |`GET` | `localhost:3000/api/suppliers/:supplier/products/:product` | Get relationship between Supplier and Product.|
+|`GET` | `localhost:3000/api/orders/customers/all` | Get **Ordered By** relationships.|  Done
+|`GET` | `localhost:3000/api/orders/:order/customers/:customer` | Get **Ordered By** relationships between specific Order and Customer.|  Done
 |`GET` | `localhost:3000/api/orders/:id/customers` | Get Cutomers who order the Order.|  Done
 |`GET` | `localhost:3000/api/customers/:id/orders` | Get Orders ordered by the Customer.|  Done
-|`POST` | `localhost:3000/api/orders/:order/customers/:customer` | Create **Ordered By** relation between Order and Customer.| Done
+|`POST` | `localhost:3000/api/orders/:order/customers/:customer` | Create **Ordered By** relationships between Order and Customer.| Done
+|`DELETE` | `localhost:3000/api/orders/:order/customers/:customer` | Delete all **Ordered By** relationships between Order and Customer.| Done
 |`GET` | `localhost:3000/api/suppliers/:id/products` | Get Products supplied by Supplier.|  Done
 |`GET` | `localhost:3000//api/products/:id/suppliers` | Get Suppliers which supplies Product.|  Done
 |`POST` | `localhost:3000/api/suppliers/:supplier/products/:product` | Create **Supplies** relationship between Supplier and Product.| Done
