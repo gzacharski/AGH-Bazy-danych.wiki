@@ -14,5 +14,6 @@
 **API**
 * [Operacje CRUD dla węzłów](https://github.com/gzacharski/AGH-Bazy-danych/wiki/W%C4%99z%C5%82y)
 * [Operacje CRUD dla relacji](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Relacje)
+* [Operacje składania zamówień na produkty](https://github.com/gzacharski/AGH-Bazy-danych/wiki/ZamówieniaProduktow)
 
 
