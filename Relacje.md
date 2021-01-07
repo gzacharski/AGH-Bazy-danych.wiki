@@ -15,11 +15,21 @@ _params:_ `{id: Number.parseInt(id)}`
 _query:_ `MATCH (a:Node)-[r:RELTYPE]->(b:Node) WHERE a.id=$idA AND a.id=$idB DELETE r`<br>
 _params:_ `{idA: Number.parseInt(idA), idB: Number.parseInt(idB)}`
 
+### Creating relationship in Express.js
+#### Prerequisites
+1. Created project schema
+
+#### Creating a relationship
+1. Create endpoint eg. _/api/nodes/all_
+1. Declare method related with endpoint in _index.js_ file
+1. Implement logic in _Controller.js_ file
+
+## Endpoints
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/suppliers/products` | Get all Suppliers and Products with relationship.|
 |`GET` | `localhost:3000/api/suppliers/:supplier/products/:product` | Get relationship between Supplier and Product.|
-## Ordered By
+### Ordered By
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/orders/customers/all` | Get **Ordered By** relationships.|  Done
@@ -28,7 +38,7 @@ _params:_ `{idA: Number.parseInt(idA), idB: Number.parseInt(idB)}`
 |`GET` | `localhost:3000/api/customers/:id/orders` | Get Orders ordered by the Customer.|  Done
 |`POST` | `localhost:3000/api/orders/:order/customers/:customer` | Create **Ordered By** relationships between Order and Customer.| Done
 |`DELETE` | `localhost:3000/api/orders/:order/customers/:customer` | Delete all **Ordered By** relationships between Order and Customer.| Done
-## Supplies
+### Supplies
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/suppliers/products/all` | Get all **Supplies** relationships.|  Done
@@ -38,7 +48,7 @@ _params:_ `{idA: Number.parseInt(idA), idB: Number.parseInt(idB)}`
 |`POST` | `localhost:3000/api/suppliers/:supplier/products/:product` | Create **Supplies** relationship between Supplier and Product.| Done
 |`PUT` | `localhost:3000/api/suppliers/:supplier/products/:product` | Update **Supplies** relationship between Supplier and Product.|
 |`DELETE` | `localhost:3000/api/suppliers/:supplier/products/:product` | Delete relationship **Supplies** between Supplier and Product.| Done
-## Belongs To
+### Belongs To
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/products/categories/all` | Get all **Belongs To** relationships.|  Done
@@ -47,7 +57,7 @@ _params:_ `{idA: Number.parseInt(idA), idB: Number.parseInt(idB)}`
 |`GET` | `localhost:3000/api/category/:id/products` | Get Products which Belong to category.|  Done
 |`POST` | `localhost:3000/api/products/:product/categories/:category` | Create **Belongs To** relationship between Product and Category.| Done
 |`DELETE` | `localhost:3000/api/orders/:order/products/:product` | Delete **Belongs To** relationship between Product and Category.| Done
-## Contains
+### Contains
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/orders/products/all` | Get all **Contains** relationships.|  Done
@@ -59,7 +69,7 @@ _params:_ `{idA: Number.parseInt(idA), idB: Number.parseInt(idB)}`
 |`DELETE` | `localhost:3000/api/orders/:order/products/:product` | Delete **Contains** relationship between Order and Product.| Done
 |`DELETE` | `localhost:3000/api/orders/products/:id` | Delete **Contains** relationship by ID.| Done
 |`PUT` | `localhost:3000/api/orders/products/:id` | Update **Contains** relationship by ID.| Done
-#### Sample Contains relationship body
+##### Sample Contains relationship body
 ```
   {
      "odId": 1,
