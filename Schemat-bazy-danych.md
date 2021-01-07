@@ -21,10 +21,31 @@ Nasza aplikacja korzysta z węzłów (oraz relacji które je łączą):
 * `companyName` (String) - nazwa firmy, np. "Exotic Liquids"
 
 ### Product
+* `id` (Integer) - unikalny identyfikator produktu, np. 1,
+* `unitPrice` (Integer) - cena za jednostkę (zawsze 0, gdyż właściwa cena przechowywana jest w relacji `Order contains Product`)
+* `unitsInStock` (Integer) - ilość dostępnych jednostek produktu, np. 39
+* `reorderLevel` (Integer) - domyślna ilość przy ponownym zamówieniu, np. 10
+* `name` (String) - nazwa produktu, np. "Chai"
+* `quantityPerUnit` (String) - ilość produktu w jednostce, np. "10 boxes x 20 bags"
+* `discontinued` (Boolean) - czy dany produkt został wycofany z obrotu, wartość 0 lub 1
+* `unitsOnOrder` (Integer) - ilość jednostek w zamówieniu (zawsze 0, gdyż właściwa ilość przechowywana jest w relacji `Order contains Product`)
 
 ### Category
+* `id` (Integer) - unikalny identyfikator kategorii, np. 1
+* `name` (String) - nazwa kategorii, np. "Beverages"
+* `description` (String) - opis, np. "Soft drinks, coffees, teas, beers, and ales"
 
 ### Order
+* `id` (String) - unikalny identyfikator zamówienia, np. 10248
+* `shipCity` (String) - miasto docelowe zamówienia, np. "Reims"
+* `freight` (Boolean) - czy zamówienie zostało wysłane drogą morską, wartość 0 lub 1
+* `requiredDate` (String) - data do której należało wysłać zamówienie, np. "1996-08-01"
+* `shipName` (String) - nazwa przewoźnika, np. "Vins et alcools Chevalier"
+* `shipPostalCode` (String) - docelowy kod pocztowy, np. "51100"
+* `shipCountry` (String) - docelowe państwo, np. "France"
+* `shippedDate` (Date) - data kiedy zamówienie zostało wysłane, np. "1996-07-16"
+* `orderDate` (Date) - data zamówienia, np. "1996-07-04"
+* `shipAddress` (String) - adres docelowy zamówienia (ulica i numer domu), np. "59 rue de l''Abbaye"
 
 ### Customer
 * `id` (String) - unikalny identyfikator klienta, np. "ALFKI"
