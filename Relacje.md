@@ -59,3 +59,12 @@ _params:_ `{idA: Number.parseInt(idA), idB: Number.parseInt(idB)}`
 |`DELETE` | `localhost:3000/api/orders/:order/products/:product` | Delete **Contains** relationship between Order and Product.| Done
 |`DELETE` | `localhost:3000/api/orders/products/:id` | Delete **Contains** relationship by ID.| Done
 |`PUT` | `localhost:3000/api/orders/products/:id` | Update **Contains** relationship by ID.| Done
+#### Sample Contains relationship body
+```
+  {
+     "odId": 1,
+     "unitPrice" : 15.89,
+     "quantity" : "6",
+     "discount" : "11.5"
+   }
+```
