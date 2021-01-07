@@ -61,21 +61,21 @@ Nasza aplikacja korzysta z węzłów (oraz relacji które je łączą):
 
 # Relacje
 
-### Relacja "supplies" (Supplier supplies Product)
+### "supplies" (Supplier supplies Product)
 * `identity` (Integer) - unikalny identyfikator relacji, np. 8
 * `start` (Integer) - unikalny identyfikator węzła startowego relacji, w tym wypadku Supplier), np. 108
 * `end` (Integer) - unikalny identyfikator węzła końcowego relacji, w tym wypadku Product), np. 140
 * `type` (String) - typ relacji, wartość "SUPPLIES"
 * `properties` (JSON) - dodatkowe własności relacji, w tym wypadku {}
 
-### Relacja "belongs to" (Product belongs to Category)
+### "belongs to" (Product belongs to Category)
 * `identity` (Integer) - unikalny identyfikator relacji, np. 9
 * `start` (Integer) - unikalny identyfikator węzła startowego relacji, w tym wypadku Product), np. 140
 * `end` (Integer) - unikalny identyfikator węzła końcowego relacji, w tym wypadku Category), np. 9
 * `type` (String) - typ relacji, wartość "BELONGS_TO"
 * `properties` (JSON) - dodatkowe własności relacji, w tym wypadku {}
 
-### Relacja "contains" (Order contains Product)
+### "contains" (Order contains Product)
 * `identity` (Integer) - unikalny identyfikator relacji, np. 183668
 * `start` (Integer) - unikalny identyfikator węzła startowego relacji, w tym wypadku Order), np. 31078
 * `end` (Integer) - unikalny identyfikator węzła końcowego relacji, w tym wypadku Customer), np. 140
@@ -86,7 +86,7 @@ Nasza aplikacja korzysta z węzłów (oraz relacji które je łączą):
     * `discount` (Float) - zniżka, np. 5.5
     * `quantity` (Float) - ilość produktu, np. 1.0
 
-### Relacja "ordered by" (Order ordered by Customer)
+### "ordered by" (Order ordered by Customer)
 * `identity` (Integer) - unikalny identyfikator relacji, np. 183669
 * `start` (Integer) - unikalny identyfikator węzła startowego relacji, w tym wypadku Order), np. 31078
 * `end` (Integer) - unikalny identyfikator węzła końcowego relacji, w tym wypadku Customer), np. 17
