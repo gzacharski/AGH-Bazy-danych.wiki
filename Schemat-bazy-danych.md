@@ -7,7 +7,7 @@ Nasza aplikacja korzysta z węzłów (oraz relacji które je łączą):
 - Order
 - Customer
 
-## Węzły
+# Węzły
 
 ### Supplier
 * `id` (Integer) - unikalny identyfikator dostawcy, np. 1
@@ -59,13 +59,36 @@ Nasza aplikacja korzysta z węzłów (oraz relacji które je łączą):
 * `title` (String) - stanowisko pracy, np. "Sales Representative"
 * `fax` (String) - numer fax, np. "030-0076545"
 
-## Relacje
+# Relacje
 
 ### Relacja "supplies" (Supplier supplies Product)
+* `identity` (Integer) - unikalny identyfikator relacji, np. 8
+* `start` (Integer) - unikalny identyfikator węzła startowego relacji, w tym wypadku Supplier), np. 108
+* `end` (Integer) - unikalny identyfikator węzła końcowego relacji, w tym wypadku Product), np. 140
+* `type` (String) - typ relacji, wartość "SUPPLIES"
+* `properties` (JSON) - dodatkowe własności relacji, w tym wypadku {}
 
 ### Relacja "belongs to" (Product belongs to Category)
+* `identity` (Integer) - unikalny identyfikator relacji, np. 9
+* `start` (Integer) - unikalny identyfikator węzła startowego relacji, w tym wypadku Product), np. 140
+* `end` (Integer) - unikalny identyfikator węzła końcowego relacji, w tym wypadku Category), np. 9
+* `type` (String) - typ relacji, wartość "BELONGS_TO"
+* `properties` (JSON) - dodatkowe własności relacji, w tym wypadku {}
 
 ### Relacja "contains" (Order contains Product)
+* `identity` (Integer) - unikalny identyfikator relacji, np. 183668
+* `start` (Integer) - unikalny identyfikator węzła startowego relacji, w tym wypadku Order), np. 31078
+* `end` (Integer) - unikalny identyfikator węzła końcowego relacji, w tym wypadku Customer), np. 140
+* `type` (String) - typ relacji, wartość "CONTAINS"
+* `properties` (JSON) - dodatkowe własności relacji, w tym wypadku:
+    * `odID` (Float) - unikalny identyfikator szczegółów zamówienia
+    * `unitPrice` (Float) - jednostkowa cena produktu, np. 20.0
+    * `discount` (Float) - zniżka, np. 5.5
+    * `quantity` (Float) - ilość produktu, np. 1.0
 
 ### Relacja "ordered by" (Order ordered by Customer)
-
+* `identity` (Integer) - unikalny identyfikator relacji, np. 183669
+* `start` (Integer) - unikalny identyfikator węzła startowego relacji, w tym wypadku Order), np. 31078
+* `end` (Integer) - unikalny identyfikator węzła końcowego relacji, w tym wypadku Customer), np. 17
+* `type` (String) - typ relacji, wartość "ORDERED_BY"
+* `properties` (JSON) - dodatkowe własności relacji, w tym wypadku {}
