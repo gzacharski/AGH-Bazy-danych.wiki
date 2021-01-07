@@ -81,7 +81,7 @@ Nasza aplikacja korzysta z węzłów (oraz relacji które je łączą):
 * `end` (Integer) - unikalny identyfikator węzła końcowego relacji, w tym wypadku Customer), np. 140
 * `type` (String) - typ relacji, wartość "CONTAINS"
 * `properties` (JSON) - dodatkowe własności relacji, w tym wypadku:
-    * `odID` (Float) - unikalny identyfikator szczegółów zamówienia
+    * `odID` (Float) - unikalny identyfikator szczegółów zamówienia, np. 1553742596.0
     * `unitPrice` (Float) - jednostkowa cena produktu, np. 20.0
     * `discount` (Float) - zniżka, np. 5.5
     * `quantity` (Float) - ilość produktu, np. 1.0
