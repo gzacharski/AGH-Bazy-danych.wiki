@@ -4,6 +4,8 @@
 **O projekcie**
 * [Uczestnicy](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Uczestnicy)
 * [Technologie](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie)
+
+**Baza danych Neo4j**
 * [Baza danych](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Schemat-bazy-danych)
 
 **Uruchamianie i testowanie**
