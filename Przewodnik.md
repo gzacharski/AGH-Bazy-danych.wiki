@@ -124,3 +124,4 @@ getAll = async (request, response) => {
     }
 }
 ```
+(Kod w naszej aplikacji: [Controller.js](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/controllers/Controller.js).)
