@@ -1,6 +1,4 @@
-## Relacje
-
-### "ordered by" (Order ordered by Customer)
+## "ordered by" (Order ordered by Customer)
 | Metoda | URL | Opis | Status
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/orders/customers/all` | Pokaż wszystkie relacje typu "ordered by". |  Zrobione
@@ -9,7 +7,7 @@
 |`GET` | `localhost:3000/api/customers/:id/orders` | Pokaż zamówienia zamówione przez danego klienta. |  Zrobione
 |`POST` | `localhost:3000/api/orders/:order/customers/:customer` | Utwórz relację "ordered by" pomiędzy zamówieniem a klientem. | Zrobione
 |`DELETE` | `localhost:3000/api/orders/:order/customers/:customer` | Usuń relację pomiędzy zamówieniem a klientem. | Zrobione
-### "supplies" (Supplier supplies Product)
+## "supplies" (Supplier supplies Product)
 | Metoda | URL | Opis | Status
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/suppliers/products/all` | Pokaż wszystkie relacje typu "supplies". |  Zrobione
@@ -19,7 +17,7 @@
 |`POST` | `localhost:3000/api/suppliers/:supplier/products/:product` | Utwórz relację "supplies" pomiędzy danym dostawcą a danym produktem. | Zrobione
 |`PUT` | `localhost:3000/api/suppliers/:supplier/products/:product` | Uaktualnij relację "supplies" pomiędzy danym dostawcą a danym produktem. |
 |`DELETE` | `localhost:3000/api/suppliers/:supplier/products/:product` | Usuń relację "supplies" pomiędzy danym dostawcą a danym produktem.| Zrobione
-### "belongs to" (Product belongs to Category)
+## "belongs to" (Product belongs to Category)
 | Metoda | URL | Opis | Status
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/products/categories/all` | Pokaż wszytkie relacje typu "belongs to". |  Zrobione
@@ -28,7 +26,7 @@
 |`GET` | `localhost:3000/api/category/:id/products` | Pokaż produkty, które należą do danej kategorii. |  Zrobione
 |`POST` | `localhost:3000/api/products/:product/categories/:category` | Utwórz relację "belongs to" pomiędzy danym produktem a daną kategorią. | Zrobione
 |`DELETE` | `localhost:3000/api/orders/:order/products/:product` | Usuń relację "belongs to" pomiędzy danym produktem a daną kategorią.| Zrobione
-### "contains" (Order contains Product)
+## "contains" (Order contains Product)
 | Metoda | URL | Opis | Status
 | --- | --- | --- | --- |
 |`GET` | `localhost:3000/api/orders/products/all` | Pokaż wszystkie relacje typu "contains". |  Zrobione
@@ -40,7 +38,7 @@
 |`DELETE` | `localhost:3000/api/orders/:order/products/:product` | Usuń relację typu "contains" pomiędzy danym zamówieniem a produktem. | Zrobione
 |`DELETE` | `localhost:3000/api/orders/products/:id` | Usuń relację typu "contains" na podstawie jej ID. | Zrobione
 |`PUT` | `localhost:3000/api/orders/products/:id` | Uaktualnij relację typu "contains" na podstawie jej ID. | Zrobione
-##### Przykładowe body zapytania dla relacji Contains
+#### Przykładowe body zapytania dla relacji Contains
 ```
   {
      "odId": 1,
