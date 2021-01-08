@@ -1,4 +1,4 @@
-![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/graph.png)
+![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/graph.png)
 
 Nasza aplikacja korzysta z węzłów (oraz relacji które je łączą):
 - Supplier
