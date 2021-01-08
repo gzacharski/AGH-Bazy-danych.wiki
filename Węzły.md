@@ -16,15 +16,6 @@
 |`PUT` | `localhost:3000/api/suppliers/:id` |  Uaktualnij dane dostawcy o określonym `id`. W ciele zapytania podaj pary klucz-wartość w formacie JSON.| Zrobione |
 |`DELETE` | `localhost:3000/api/suppliers/:id` | Usuń dostawcę o określonym `id` z bazy danych | Zrobione |
 
-## Shipper
-| Metoda | URL | Opis | Status |
-| --- | --- | --- | --- |
-|`GET` | `localhost:3000/api/shippers` | Pokaż wszystkich przewoźników | Zrobione |
-|`GET` | `localhost:3000/api/shippers/:id` | Pokaż przewoźnika o określonym `id` | Zrobione |
-|`POST` | `localhost:3000/api/shippers` | Stwórz przewoźnika. W ciele zapytania podaj pary klucz-wartość w formacie JSON. | Zrobione |
-|`PUT` | `localhost:3000/api/shippers/:id` | Uaktualnij dane przewoźnika o określonym `id`. W ciele zapytania podaj pary klucz-wartość w formacie JSON. | Zrobione |
-|`DELETE` | `localhost:3000/api/shippers/:id` | Usuń przewoźnika o określonym `id` z bazy danych | Zrobione |
-
 ## Product
 | Metoda | URL | Opis | Status |
 | --- | --- | --- | --- |
@@ -43,15 +34,6 @@
 |`PUT` | `localhost:3000/api/Orders/:id` | Uaktualnij dane zamówienia o określonym `id`. W ciele zapytania podaj pary klucz-wartość w formacie JSON. | W toku |
 |`DELETE` | `localhost:3000/api/Orders/:id` | Usuń zamówienie o określonym `id` z bazy danych | W toku |
 
-## Employee
-| Metoda | URL | Opis | Status |
-| --- | --- | --- | --- |
-|`GET` | `localhost:3000/api/employees` | Pokaż wszystkich pracowników | Zrobione |
-|`GET` | `localhost:3000/api/employees/:id` | Pokaż pracownika o określonym `id` | Zrobione |
-|`POST` | `localhost:3000/api/employees` | Stwórz pracownika. W ciele zapytania podaj pary klucz-wartość w formacie JSON. | Zrobione |
-|`PUT` | `localhost:3000/api/employees/:id` | Uaktualnij dane pracownika o określonym `id`. W ciele zapytania podaj pary klucz-wartość w formacie JSON. | Zrobione |
-|`DELETE` | `localhost:3000/api/employees/:id` | Usuń pracownika o określonym `id` z bazy danych | Zrobione |
-
 ## Category
 | Metoda | URL | Opis | Status |
 | --- | --- | --- | --- |
@@ -60,6 +42,3 @@
 |`POST` | `localhost:3000/api/categories` | Stwórz kategorię. W ciele zapytania podaj pary klucz-wartość w formacie JSON. | Zrobione |
 |`PUT` | `localhost:3000/api/categories/:id` | Uaktualnij dane kategorii o określonym `id`. W ciele zapytania podaj pary klucz-wartość w formacie JSON. | Zrobione |
 |`DELETE` | `localhost:3000/api/categories/:id` | Usuń kategorię o określonym `id` z bazy danych | Zrobione |
-
-
-
