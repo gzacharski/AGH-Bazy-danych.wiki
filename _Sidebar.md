@@ -6,7 +6,7 @@
 * [Technologie](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie)
 
 **Baza danych Neo4j**
-* Modelowanie w Neo4j
+* [Modelowanie w Neo4j](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Modelowanie-w-Neo4j)
 * Import danych
 * [Schemat bazy danych](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Schemat-bazy-danych)
 
