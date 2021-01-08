@@ -1,4 +1,4 @@
-1. CRUD dla Customer, Supplier, Category (done).
+1. ~~CRUD dla Customer, Supplier, Category (done).~~
 1. CRUD dla Order (wszystko przesyłamy w body zapytania):
     1. (Create) Składanie zamówienia za pomocą formularza: (POST /api/orders)
         1. Ustawienie Order properties
@@ -15,6 +15,6 @@
     1. (Read) Wyświetlenie wszystkich produktów (GET /api/products)
     1. (Update) Edycja wszystkich pól (PUT /api/products/:product)
     1. (Delete) Usuwanie produktu (DELETE /api/products/:product)
-1. Lista wszystkich produktów zakupiona przez danego Użytkownika (we frontendzie w tej samej zakładce co CRUD dla Customer) (w danym okresie czasu) [Grzegorz]
+1. ~~Lista wszystkich produktów zakupiona przez danego Użytkownika (we frontendzie w tej samej zakładce co CRUD dla Customer) (w danym okresie czasu) [Grzegorz]~~
 1. Lista Użytkowników obsłużona przez danego Dostawcę (Supplier) (we frontendzie w tej samej zakładce co CRUD dla Supplier) (w danym okresie czasu) [Bartosz] - zrobione wykorzystując kilka zapytań do bazy: _/api/suppliers/:id/customers/:from/:to/manyqueries_ oraz wykorzystując jedno złożone: _/api/suppliers/:id/customers/:from/:to/onequery_, wykorzystanie tego w przyszłości do pomiarów wydajności
 1. Statystyka przychodów dla poszczególnych produktów i ewentualnie później zagregowane dla kategorii (we frontendzie osobna zakładka Stats) [Marcin]
