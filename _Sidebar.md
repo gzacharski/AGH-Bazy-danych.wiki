@@ -18,6 +18,7 @@
 
 **Tutorial**
 * [Przewodnik po Neo4j i Node.js](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Przewodnik)
+* [Cypher](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Cypher)
 
 **ToDo**
 * [Złożone zapytania do bazy danych](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Z%C5%82o%C5%BCone-zapytania-do-bazy-danych)
