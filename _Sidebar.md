@@ -17,7 +17,7 @@
 * [Operacje składania zamówień na produkty](https://github.com/gzacharski/AGH-Bazy-danych/wiki/ZamówieniaProduktow)
 
 **Tutorial**
-* [Przewodnik po Neo4j i Node.js](https://github.com/gzacharski/AGH-Bazy-danych/wiki/przewodnik)
+* [Przewodnik po Neo4j i Node.js](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Przewodnik)
 
 **ToDo**
 * [Złożone zapytania do bazy danych](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Z%C5%82o%C5%BCone-zapytania-do-bazy-danych)
