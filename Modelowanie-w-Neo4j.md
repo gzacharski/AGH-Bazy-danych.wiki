@@ -16,7 +16,17 @@ Rozpoczynając modelowanie w bazie Neo4j trzeba zaznaczyć kilka poniższych fak
 Pamiętając o tych trzech powyższych faktach, możemy przystąpić do modelowania grafowej bazy danych w Neo4j.
 
 #### Modelowanie węzłów
-* Każdy wiersz tabeli Suppliers zostanie zamodelowany jako osobny węzeł z etykietą Suppliers. Atrybuty (kolumny) każdego wiersza zostają zapisane w polu properties
+* Każdy **wiersz** tabeli _Suppliers_ zostanie zamodelowany jako osobny **węzeł** z etykietą _Supplier_. Atrybuty (kolumny) każdego wiersza zostają zapisane w polu properties każdego węzła.
+
+Podobnie postępujemy z innymi tabelami:
+* Każdy **wiersz** tabeli _Products_ jest modelowany jako osobny **węzeł** z etykietą _Product_.
+* Każdy **wiersz** tabeli _Suppliers_ jest modelowany jako osobny **węzeł** z etykietą _Supplier_.
+* Każdy **wiersz** tabeli _Categories_ jest modelowany jako osobny **węzeł** z etykietą _Category_.
+* Każdy **wiersz** tabeli _Employees_ jest modelowany jako osobny **węzeł** z etykietą _Employee_.
+
+#### Modelowanie relacji
+
+
 
 ## Model grafowy bazy danych Northwind
 ![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/graph.png)
