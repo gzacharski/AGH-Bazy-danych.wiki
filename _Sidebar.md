@@ -7,7 +7,7 @@
 
 **Baza danych Neo4j**
 * [Modelowanie w Neo4j](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Modelowanie-w-Neo4j)
-* Import danych
+* [Import danych](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Import-danych)
 * [Schemat bazy danych](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Schemat-bazy-danych)
 
 **Uruchamianie i testowanie**
