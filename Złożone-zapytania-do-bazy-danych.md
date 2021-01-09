@@ -1,17 +1,17 @@
 ## Front-end
-1. Dodać w navbar:
+1. Dodać w navbar: [Marcin]
    *  **Statistics for products**
    *  **Statistics for category**
-1. Podpiąć back-end CRUD operations do:
+1. Podpiąć back-end CRUD operations do: [Grzegorz]
    * Suppliers
    * Customers
    * Categories
-1. Dodawanie produktu: 
+1. Dodawanie produktu: [Grzegorz]
    * uzupełnić o listę suppliera oraz listę categories
    * constrains: wszystkie pola trzeba podać, 
    * discontinued przy dodawaniu zawsze false, zmienić discontinued z 0/1 na false/true
    * możliwość dodania kilku kategorii do jednego produktu
-1. Order
+1. Order [Bartek]
    * constraints: nie można zamówić gdy discontinued, nie można zamówić więcej niż units in stock.
    * możliwość dodania kilku produktów
    * przy tworzeniu orderu ustalasz tylko jedną datę: OrderDate
