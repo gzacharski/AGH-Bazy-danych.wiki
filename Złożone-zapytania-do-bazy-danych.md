@@ -8,11 +8,13 @@
    * Categories
 1. Dodawanie produktu: 
    * uzupełnić o listę suppliera oraz listę categories
-   * constrains: wszystkie pola trzeba podać, nie można zamówić gdy discontinued, nie można zamówić więcej niż units in stock.
+   * constrains: wszystkie pola trzeba podać, 
    * discontinued przy dodawaniu zawsze false, zmienić discontinued z 0/1 na false/true
    * możliwość dodania kilku kategorii do jednego produktu
-
-
+1. Order
+   * constraints: nie można zamówić gdy discontinued, nie można zamówić więcej niż units in stock.
+   * możliwość dodania kilku produktów
+   * przy tworzeniu orderu ustalasz tylko jedną datę: OrderDate
 
 ## Pozostałe
 1. ~~CRUD dla Customer, Supplier, Category (done).~~
