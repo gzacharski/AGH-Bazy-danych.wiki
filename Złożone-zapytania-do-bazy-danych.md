@@ -1,3 +1,20 @@
+## Front-end
+1. Dodać w navbar:
+   *  **Statistics for products**
+   *  **Statistics for category**
+1. Podpiąć back-end CRUD operations do:
+   * Suppliers
+   * Customers
+   * Categories
+1. Dodawanie produktu: 
+   * uzupełnić o listę suppliera oraz listę categories
+   * constrains: wszystkie pola trzeba podać, nie można zamówić gdy discontinued, nie można zamówić więcej niż units in stock.
+   * discontinued przy dodawaniu zawsze false, zmienić discontinued z 0/1 na false/true
+   * możliwość dodania kilku kategorii do jednego produktu
+
+
+
+## Pozostałe
 1. ~~CRUD dla Customer, Supplier, Category (done).~~
 1. CRUD dla Order (wszystko przesyłamy w body zapytania):
     1. (Create) Składanie zamówienia za pomocą formularza: (POST /api/orders)
