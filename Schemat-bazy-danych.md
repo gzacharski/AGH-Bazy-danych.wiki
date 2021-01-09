@@ -7,6 +7,8 @@ Nasza aplikacja korzysta z węzłów (oraz relacji które je łączą):
 - Order
 - Customer
 
+Poniżej przedstawiamy jakie właściwości mają poszczególne węzły oraz relacje. 
+
 # Węzły
 
 ### Supplier
