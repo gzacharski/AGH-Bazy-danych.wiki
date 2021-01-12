@@ -2,10 +2,10 @@
 1. Dodać w navbar: [Marcin]
    *  **Statistics for products**
    *  **Statistics for category**
-1. Podpiąć back-end CRUD operations do: [Grzegorz]
-   * Suppliers
-   * Customers
-   * Categories
+1. ~~Podpiąć back-end CRUD operations do: [Grzegorz]~~
+   * ~~Suppliers~~
+   * ~~Customers~~
+   * ~~Categories~~
 1. Dodawanie produktu: [Grzegorz]
    * uzupełnić o listę suppliera oraz listę categories
    * constrains: wszystkie pola trzeba podać, 
