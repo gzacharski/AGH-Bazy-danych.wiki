@@ -15,6 +15,7 @@
    * constraints: nie można zamówić gdy discontinued, nie można zamówić więcej niż units in stock.
    * możliwość dodania kilku produktów
    * przy tworzeniu orderu ustalasz tylko jedną datę: OrderDate
+1. Dodać walidację do formularzy (jeśli starczy czasu)
 
 ## Pozostałe
 1. ~~CRUD dla Customer, Supplier, Category (done).~~
