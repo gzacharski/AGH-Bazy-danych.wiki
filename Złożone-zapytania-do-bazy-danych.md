@@ -14,7 +14,7 @@
 1. Order [Bartek]
    * constraints: nie można zamówić gdy discontinued, nie można zamówić więcej niż units in stock.
    * możliwość dodania kilku produktów
-   * przy tworzeniu orderu ustalasz tylko jedną datę: OrderDate
+   * przy tworzeniu orderu ustalasz tylko jedną datę: OrderDate - order date w backendzie jako current date
 1. Dodać walidację do formularzy (jeśli starczy czasu)
 
 ## Pozostałe
