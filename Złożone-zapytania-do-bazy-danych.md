@@ -11,6 +11,13 @@
    * constrains: wszystkie pola trzeba podać, 
    * ~~discontinued przy dodawaniu zawsze false, zmienić discontinued z 0/1 na false/true~~
    * ~~możliwość dodania kilku kategorii do jednego produktu~~
+1. Wyświetlanie informacji o produkcie: [Grzegorz]
+   * pokazywać do jakich należy kategorii - GET '/api/products/:id/categories'
+   * pokazywać do jakiego ma dostawcę - GET '/api/products/:id/suppliers'
+1. Wyświetlanie edycji produktu : [Grzegorz]
+   * url - PUT '/api/products/:id'
+
+
 1. Order [Bartek]
    * constraints: nie można zamówić gdy discontinued, nie można zamówić więcej niż units in stock.
    * możliwość dodania kilku produktów
