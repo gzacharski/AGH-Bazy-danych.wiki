@@ -7,10 +7,10 @@
    * ~~Customers~~
    * ~~Categories~~
 1. Dodawanie produktu: [Grzegorz]
-   * uzupełnić o listę suppliera oraz listę categories
+   * ~~uzupełnić o listę suppliera oraz listę categories~~
    * constrains: wszystkie pola trzeba podać, 
-   * discontinued przy dodawaniu zawsze false, zmienić discontinued z 0/1 na false/true
-   * możliwość dodania kilku kategorii do jednego produktu
+   * ~~discontinued przy dodawaniu zawsze false, zmienić discontinued z 0/1 na false/true~~
+   * ~~możliwość dodania kilku kategorii do jednego produktu~~
 1. Order [Bartek]
    * constraints: nie można zamówić gdy discontinued, nie można zamówić więcej niż units in stock.
    * możliwość dodania kilku produktów
