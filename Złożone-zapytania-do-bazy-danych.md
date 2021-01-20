@@ -1,6 +1,6 @@
 ##Dokumentacja
-1. Simple CRUD
-1. Product CRUD
+1. Simple CRUD - Grzegorz
+1. Product CRUD - Grzegorz
 
 ## Front-end
 1. Dodać w navbar: [Marcin]
