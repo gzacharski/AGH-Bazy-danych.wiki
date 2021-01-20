@@ -1,3 +1,7 @@
+##Dokumentacja
+1. Simple CRUD
+1. Product CRUD
+
 ## Front-end
 1. Dodać w navbar: [Marcin]
    *  **Statistics for products**
