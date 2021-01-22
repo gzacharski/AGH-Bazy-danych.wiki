@@ -1,5 +1,7 @@
 # Pisanie kodu Cypher
 
+Więcej przykładów znajduje się w [CRUD dla produktu](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Operacje-CRUD-dla-produktu), [CRUD dla zamówień](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Operacje-CRUD-do-sk%C5%82adania-zam%C3%B3wie%C5%84) oraz [Statystyki](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Statystyki).
+
 ## Relacje
 
 #### Utworzenie relacji pomiędzy dwoma istniejącymi węzłami
