@@ -1,5 +1,5 @@
 ## Product Order
-### CRUD dla zamówienia REST API
+### CRUD dla zamówienia
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
 |`GET` | `http://localhost:3000/api/orders` | Pokaż wszystkie zamówienia wraz z klientem, detalami (właściwościami relacji Contains), produktami|  Zrobione
