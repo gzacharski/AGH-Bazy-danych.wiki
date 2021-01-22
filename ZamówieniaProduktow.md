@@ -48,7 +48,7 @@ Przykładowe ciało zapytania dodającego nowe zamówienie do bazy:
 }
 ```
 Zapytanie w języku Cypher:
-
+![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/CreateNewOrder.png)
 
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
@@ -91,6 +91,8 @@ Przykładowe ciało zapytania aktualizującego obecne elementy zamówienia:
         ]
 }
 ```
+Zapytanie w języku Cypher:
+![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/UpdateExistingOrder.png)
 
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
@@ -132,11 +134,15 @@ Przykładowe ciało zapytania aktualizującego obecne zamówienie - usunięcie i
         ]
 }
 ```
+Zapytanie w języku Cypher:
+![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/UpdateDeleteAddNewProducts.png)
+
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
 |`DELETE` | `http://localhost:3000/api/orders/:id` | Usuń zamówienie o podanym ID wraz z relacjami Ordered By i Contains .|  Zrobione
 
-### Do celów porównania czasu działania
+
+### Do celów porównania czasu realizacji zapytania
 #### Dodanie jednego produktu - kilka prostych zapytań do bazy vs jedno złożone
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
@@ -159,6 +165,21 @@ Przykładowe ciało powyższego zapytania dodającego zamówienie na jeden wybra
      "discount" : 5.5           
 }
 ```
+Zapytania w języku Cypher:
+
+Utworzenie węzła Order:
+
+![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/ManySimpleCreateOrder.png)
+
+
+Utworzenie relacji Ordered By:
+
+![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/ManySimpleOrderedBy.png)
+
+Utworzenie relacji Contains:
+
+![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/ManySimpleCreateContains.png)
+
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
 |`POST` | `http://localhost:3000/api/orders/oneproduct` | Utwórz zamówienie na jeden produkt przy wykorzystaniu jednego złożonego zapytania.|  Zrobione
@@ -182,3 +203,10 @@ Przykładowe ciało powyższego zapytania dodającego zamówienie na jeden wybra
     "discount" : 4.5
 }
 ```
+Zapytanie w języku Cypher:
+
+![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/CreateOneOrderCompex.png)
+
+Średni pomiar czasu przetwarzania zapytania dla przypadku:
+- większej ilości prostych zapytań: _187 ms_
+- jednego złożonego zapytania: _107 ms_
