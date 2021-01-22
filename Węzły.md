@@ -24,21 +24,3 @@
 |`POST` | `localhost:3000/api/categories` | Stwórz kategorię. W ciele zapytania podaj pary klucz-wartość w formacie JSON. | Zrobione |
 |`PUT` | `localhost:3000/api/categories/:id` | Uaktualnij dane kategorii o określonym `id`. W ciele zapytania podaj pary klucz-wartość w formacie JSON. | Zrobione |
 |`DELETE` | `localhost:3000/api/categories/:id` | Usuń kategorię o określonym `id` z bazy danych | Zrobione |
-
-## Product
-| Metoda | URL | Opis | Status |
-| --- | --- | --- | --- |
-|`GET` | `localhost:3000/api/products` | Pokaż wszystkie produkty | Zrobione |
-|`GET` | `localhost:3000/api/products/:id` | Pokaż produkt o określonym `id` | W toku |
-|`POST` | `localhost:3000/api/products` | Stwórz produkt. W ciele zapytania podaj pary klucz-wartość w formacie JSON, w tym `id` dostawcy (Supplier) oraz listę `id` kategorii (Category). | W toku |
-|`PUT` | `localhost:3000/api/products/:id` | Uaktualnij dane produktu o określonym `id`. W ciele zapytania podaj pary klucz-wartość w formacie JSON. | W toku |
-|`DELETE` | `localhost:3000/api/products/:id` | Usuń produkt o określonym `id` z bazy danych | W toku |
-
-## Order
-| Metoda | URL | Opis | Status |
-| --- | --- | --- | --- |
-|`GET` | `localhost:3000/api/orders` | Pokaż wszystkie zamówienia | Zrobione |
-|`GET` | `localhost:3000/api/orders/:id` | Pokaż zamówienie o określonym `id` | W toku |
-|`POST` | `localhost:3000/api/orders` | Stwórz zamówienie. W ciele zapytania podaj pary klucz-wartość w formacie JSON, w tym `id` klienta (Customer) oraz listę `id` produktów (Product). | W toku |
-|`PUT` | `localhost:3000/api/orders/:id` | Uaktualnij dane zamówienia o określonym `id`. W ciele zapytania podaj pary klucz-wartość w formacie JSON. | W toku |
-|`DELETE` | `localhost:3000/api/orders/:id` | Usuń zamówienie o określonym `id` z bazy danych | W toku |
