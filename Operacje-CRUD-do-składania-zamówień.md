@@ -150,7 +150,12 @@ Przykładowe ciało zapytania aktualizującego obecne zamówienie - usunięcie i
 ```
 Zapytanie w języku Cypher:
 ![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/UpdateDeleteAddNewProducts.png)
-
+Tok postępowania przy tworzeniu i realizacji zapytania:
+- Usunięcie (DELETE) istniejących relacji Contains między zamówieniem (węzłem Order) a produktami (węzły Product) wg ID zamówienia (WHERE)
+- Wybranie z bazy klienta i istniejące zamówienie o podanych ID
+- Transformacja listy szczegółów zamówienia na pojedyncze rekordy.
+- Utworzenie relacji Contains między zamówieniem a produktami.
+- Zwrócenie wyniku.
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
 |`DELETE` | `http://localhost:3000/api/orders/:id` | Usuń zamówienie o podanym ID wraz z relacjami Ordered By i Contains .|  Zrobione
