@@ -1,0 +1,1 @@
+## Złożone operacje CRUD dla Produktu
