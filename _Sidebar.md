@@ -18,7 +18,7 @@
 **API**
 * [Operacje CRUD dla węzłów](https://github.com/gzacharski/AGH-Bazy-danych/wiki/W%C4%99z%C5%82y)
 * [Operacje CRUD dla relacji](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Relacje)
-* [Operacje CRUD do składania zamówień](https://github.com/gzacharski/AGH-Bazy-danych/wiki/ZamówieniaProduktow)
+* [Operacje CRUD do składania zamówień](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Operacje-CRUD-do-sk%C5%82adania-zam%C3%B3wie%C5%84)
 
 **Tutorial**
 * [Przewodnik po Neo4j i Node.js](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Przewodnik)
