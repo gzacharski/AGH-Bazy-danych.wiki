@@ -47,6 +47,9 @@ Przykładowe ciało zapytania dodającego nowe zamówienie do bazy:
         ]
 }
 ```
+Zapytanie w języku Cypher:
+
+
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
 |`PUT` | `http://localhost:3000/api/orders/existing` | Edytuj obecne zamówienie na produkty - korekta właściwości węzła Order i istniejących właściwości relacji Contains. Nie można dodać ani odjąć nowych produktów, można natomiast edytować np. ilość sztuk zamówienia konkretnego produktu, który istniał w pierwotnej wersji zamówienia.|  Zrobione
