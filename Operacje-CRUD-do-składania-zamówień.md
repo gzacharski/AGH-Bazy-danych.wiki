@@ -156,6 +156,7 @@ Tok postępowania przy tworzeniu i realizacji zapytania:
 - Transformacja listy szczegółów zamówienia na pojedyncze rekordy.
 - Utworzenie relacji Contains między zamówieniem a produktami.
 - Zwrócenie wyniku.
+
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
 |`DELETE` | `http://localhost:3000/api/orders/:id` | Usuń zamówienie o podanym ID wraz z relacjami Ordered By i Contains .|  Zrobione
