@@ -227,6 +227,6 @@ Zapytanie w języku Cypher:
 
 ![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/CreateOneOrderCompex.png)
 
-Średni pomiar czasu przetwarzania zapytania dla przypadku:
+Średni pomiar czasu przetwarzania (dla 1000 wywołań) zapytania dla przypadku:
 - większej ilości prostych zapytań: _187 ms_
 - jednego złożonego zapytania: _107 ms_
