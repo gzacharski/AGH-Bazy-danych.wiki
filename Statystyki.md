@@ -46,6 +46,11 @@ RETURN {
 }
 ```
 
+Tok postępowania przy tworzeniu i realizacji zapytania:
+* Połączenie węzłów Order, Product oraz Category łączącymi je relacjami (klauzula `MATCH`) oraz zwrócenie jedynie ścieżek, w których jest kategoria o określonym ID (`WHERE`)
+* Następnie jest wykonywane podzapytanie (subquery) za pomocą klauzuli `CALL`, w którym łączone są węzły Order, Product, Category oraz Supplier za pomocą łączących je relacji (`MATCH`), zwracane są tylko te wyniki, w których jest kategoria o określonym ID (`WHERE`), na koniec zwracane są: nazwa najczęściej kupowanego produktu, dostawca najczęściej kupowanego produktu oraz ilość sprzedanych jego sztuk. Jest to wykonane za pomocą zwrócenia wszystkich wyników produktów w tej kategorii, posortowaniu ich malejąco wg ilości sprzedanych sztuk (`ORDER BY ... DESC`), a na koniec zwrócenie jedynie pierwszego wyniku (`LIMIT 1`), czyli produktu, który był najczęściej kupowany
+* Na koniec zwracane są wszystkie statystyki (`RETURN`) w formacie JSON, większość jest utworzona za pomocą funkcji agregujących takich jak `avg` dla średniej arytmetycznej czy `sum` dla sumy wartości
+
 ### Statystyki dla danego produktu
 
 | Metoda | URL | Opis
@@ -66,6 +71,10 @@ RETURN {
 }
 ```
 
+Tok postępowania przy tworzeniu i realizacji zapytania:
+* Połączenie węzłów Order oraz Product łączącą je relacją CONTAINS (klauzula `MATCH`) oraz zwrócenie jedynie ścieżek, w których jest kategoria o określonym ID (`WHERE`)
+* Następnie zwracane są statystyki w formacie JSON, które zostały utworzone przy pomocy funkcji agregujących `sum` dla sumy wartości, `avg` dla średniej arytmetycznej, `max` dla maksymalnej wartości, `collect` dla utworzenia listy wartości. Dla statystyki `countriesShipped` użyto słowa kluczowego `DISTINCT` aby zostały zwrócone wartości bez duplikatów
+
 ### Statystyki dla wszystkich produktów
 | Metoda | URL | Opis
 | --- | --- | --- |
@@ -85,3 +94,6 @@ RETURN
     countriesShipped: collect(DISTINCT o.shipCountry) 
 }
 ```
+
+Tok postępowania przy tworzeniu i realizacji zapytania:
+* Podobnie jak przy "Statystyki dla danego produktu", jednak wyniki nie zostały przefiltrowane za pomocą klauzuli `WHERE`, dzięki temu zostaną zwrócone statystyki dla wszystkich produktów
