@@ -2,6 +2,8 @@
 ### CRUD dla zamówienia
 | Metoda | URL | Opis | Status |
 | --- | --- | --- | --- |
+|`GET` | `http://localhost:3000/api/orders/old` | Pokaż wszystkie zamówienia - tylko właściwości węzła Order | Zrobione |
+|`GET` | `localhost:3000/api/orders/:id` | Pokaż zamówienie o określonym `id` - tylko właściwości węzła Order | Zrobione |
 |`GET` | `http://localhost:3000/api/orders` | Pokaż wszystkie zamówienia wraz z klientem, detalami (właściwościami relacji Contains), produktami|  Zrobione
 |`GET` | `http://localhost:3000/api/orders/customers/:id` | Pokaż wszystkie zamówienia klienta o danym nr ID detalami (właściwościami relacji Contains), produktami|  Zrobione
 |`GET` | `http://localhost:3000/api/orders/:id/customer/orderdetails` | Pokaż szczegóły zamówienia o danym nr ID - klient, właściwości relacji Contains, Produkty. |  Zrobione
@@ -60,6 +62,7 @@ Tok postępowania przy tworzeniu i realizacji zapytania:
 
 | Metoda | URL | Opis | Status |
 | --- | --- | --- | --- |
+|`PUT` | `http://localhost:3000/api/orders/:id/old` | Uaktualnij dane zamówienia o określonym `id`. W ciele zapytania podaj pary klucz-wartość w formacie JSON. - Tylko właściwości węzła Order | Zrobione |
 |`PUT` | `http://localhost:3000/api/orders/existing` | Edytuj obecne zamówienie na produkty - korekta właściwości węzła Order i istniejących właściwości relacji Contains. Nie można dodać ani odjąć nowych produktów, można natomiast edytować np. ilość sztuk zamówienia konkretnego produktu, który istniał w pierwotnej wersji zamówienia.|  Zrobione
 
 Przykładowe ciało zapytania aktualizującego obecne elementy zamówienia:
@@ -162,7 +165,7 @@ Tok postępowania przy tworzeniu i realizacji zapytania:
 |`DELETE` | `http://localhost:3000/api/orders/:id` | Usuń zamówienie o podanym ID wraz z relacjami Ordered By i Contains .|  Zrobione
 
 
-### Do celów porównania czasu realizacji zapytania
+### Porównanie czasu realizacji zapytań
 #### Dodanie jednego produktu - kilka prostych zapytań do bazy vs jedno złożone
 | Metoda | URL | Opis | Status |
 | --- | --- | --- | --- |
