@@ -7,7 +7,7 @@
 |`GET` | `http://localhost:3000/api/orders` | Pokaż wszystkie zamówienia wraz z klientem, detalami (właściwościami relacji Contains), produktami|  Zrobione
 |`GET` | `http://localhost:3000/api/orders/customers/:id` | Pokaż wszystkie zamówienia klienta o danym nr ID detalami (właściwościami relacji Contains), produktami|  Zrobione
 |`GET` | `http://localhost:3000/api/orders/:id/customer/orderdetails` | Pokaż szczegóły zamówienia o danym nr ID - klient, właściwości relacji Contains, Produkty. |  Zrobione
-|`POST` | `http://localhost:3000/api/orders` | Utwórz nowe zamówienie składające się z kilku produktów.|  Zrobione
+|`POST` | `http://localhost:3000/api/orders` | Utwórz nowe zamówienie składające się z kilku produktów. W ciele zapytania podaj pary klucz-wartość w formacie JSON, w tym `id` klienta (Customer) oraz listę szczegółów zamówienia (właściwości relacji Contains) wraz `id` produków (Product).|  Zrobione
 
 Przykładowe ciało zapytania dodającego nowe zamówienie do bazy:
 ```
