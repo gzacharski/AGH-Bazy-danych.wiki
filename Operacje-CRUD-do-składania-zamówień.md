@@ -1,6 +1,6 @@
 ## Zamówienia
 ### CRUD dla zamówienia
-| Method | URL | Description | Status
+| Metoda | URL | Opis | Status |
 | --- | --- | --- | --- |
 |`GET` | `http://localhost:3000/api/orders` | Pokaż wszystkie zamówienia wraz z klientem, detalami (właściwościami relacji Contains), produktami|  Zrobione
 |`GET` | `http://localhost:3000/api/orders/customers/:id` | Pokaż wszystkie zamówienia klienta o danym nr ID detalami (właściwościami relacji Contains), produktami|  Zrobione
@@ -58,7 +58,7 @@ Tok postępowania przy tworzeniu i realizacji zapytania:
 - Zmiana właściwości relacji, na te podane w ciele zapytania - SET.
 - Zwrócenie obiektów: klienta, zamówienia, relacji Contains (szczegółów zamówienia), produktu - klauzura RETURN
 
-| Method | URL | Description | Status
+| Metoda | URL | Opis | Status |
 | --- | --- | --- | --- |
 |`PUT` | `http://localhost:3000/api/orders/existing` | Edytuj obecne zamówienie na produkty - korekta właściwości węzła Order i istniejących właściwości relacji Contains. Nie można dodać ani odjąć nowych produktów, można natomiast edytować np. ilość sztuk zamówienia konkretnego produktu, który istniał w pierwotnej wersji zamówienia.|  Zrobione
 
@@ -108,7 +108,7 @@ Tok postępowania przy tworzeniu i realizacji zapytania:
 - Wyszukanie relacji Contains o podanym ID i zmiana ich właściwości.
 - Zwrócenie wyniku.
 
-| Method | URL | Description | Status
+| Metoda | URL | Opis | Status |
 | --- | --- | --- | --- |
 |`PUT` | `http://localhost:3000/api/orders/new` | Edytuj obecne zamówienie na produkty - korekta właściwości węzła Order, usunięcie obecnych i stworzenie nowych relacji Contains z odniesieniem do aktualnych produktów i szczegółów zamówienia.|  Zrobione
 
@@ -157,14 +157,14 @@ Tok postępowania przy tworzeniu i realizacji zapytania:
 - Utworzenie relacji Contains między zamówieniem a produktami.
 - Zwrócenie wyniku.
 
-| Method | URL | Description | Status
+| Metoda | URL | Opis | Status |
 | --- | --- | --- | --- |
 |`DELETE` | `http://localhost:3000/api/orders/:id` | Usuń zamówienie o podanym ID wraz z relacjami Ordered By i Contains .|  Zrobione
 
 
 ### Do celów porównania czasu realizacji zapytania
 #### Dodanie jednego produktu - kilka prostych zapytań do bazy vs jedno złożone
-| Method | URL | Description | Status
+| Metoda | URL | Opis | Status |
 | --- | --- | --- | --- |
 |`POST` | `http://localhost:3000/api/customers/:customer/products/:product` | Utwórz zamówienie na jeden produkt przy wykorzystaniu kilku prostych zapytań.|  Zrobione
 
@@ -200,7 +200,7 @@ Utworzenie relacji Contains:
 
 ![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/ManySimpleCreateContains.png)
 
-| Method | URL | Description | Status
+| Metoda | URL | Opis | Status |
 | --- | --- | --- | --- |
 |`POST` | `http://localhost:3000/api/orders/oneproduct` | Utwórz zamówienie na jeden produkt przy wykorzystaniu jednego złożonego zapytania.|  Zrobione
 
