@@ -49,10 +49,10 @@ Przykładowe ciało zapytania dodającego nowe zamówienie do bazy:
 ```
 Zapytanie w języku Cypher:
 ![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/CreateNewOrder.png)
-Tok postępowania przy tworzeniu zapytania:
+Tok postępowania przy tworzeniu i realizacji zapytania:
 - Utworzenie (klauzura CREATE) węzła Order o ID (klauzura WHERE do deklaracji ID nowo utworzonego węzła) i przypisanie właściwości podanym w ciele zapytania (SET), przekazanie do wyjścia obiektu zamówienia (order) - komenda WITH.
 - Wyszukanie klienta o podanym ID (MATCH) i utworzenie relacji Ordered By między zamówieniem (węzłem Order) a klientem (węzeł Customer) - MERGE, przekazanie do wyjścia obiektu klienta, zamówienia, listy szczegółów zamówienia.
-- Transformacja listy szczegółów zamówienia na pojedyncze rekordy.
+- Transformacja listy szczegółów zamówienia na pojedyncze rekordy - UNWIND.
 - Wyszukanie produktu (węzeł Product) - klauzura MATCH, o podanym ID - WHERE. Dodatkowo walidacja - WHERE
 - Utworzenie relacji Contains pomiędzy istniejącym już węzłem Order, a węzłem Product.
 - Zmiana właściwości relacji, na te podane w ciele zapytania - SET.
@@ -101,6 +101,12 @@ Przykładowe ciało zapytania aktualizującego obecne elementy zamówienia:
 ```
 Zapytanie w języku Cypher:
 ![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/UpdateExistingOrder.png)
+Tok postępowania przy tworzeniu i realizacji zapytania:
+- Wybranie z bazy klienta i istniejące zamówienie o podanych ID
+- Zmiana właściwości węzła zamówienia
+- Transformacja listy szczegółów zamówienia na pojedyncze rekordy.
+- Wyszukanie relacji Contains o podanym ID i zmiana ich właściwości.
+- Zwrócenie wyniku.
 
 | Method | URL | Description | Status
 | --- | --- | --- | --- |
