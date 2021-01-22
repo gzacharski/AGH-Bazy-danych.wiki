@@ -1,5 +1,5 @@
 ## Statystyki
-| Method | URL | Description | Status
+| Metoda | URL | Opis | Status
 | --- | --- | --- | --- |
 |`GET` | `http://localhost:3000/stats/products/customers/:customerID/orders?from&to` | Pokaż listę produktów kupionych przez klienta w danym okresie czasu|  Zrobione
 |`GET` | `http://localhost:3000/stats/products/:id` | Pokaż statystyki dla konkretnego produktu |  Zrobione
