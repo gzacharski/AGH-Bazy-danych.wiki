@@ -85,7 +85,7 @@ Przykładowe ciało zapytania aktualizującego obecne elementy zamówienia:
                 "productId": 32,
                 "odID": 214340,
                 "unitPrice": 8.99,
-                "quantity": 0,
+                "quantity": 1,
                 "discount" : 5.0
             }
         ]
