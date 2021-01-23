@@ -3,9 +3,9 @@
 1. Product CRUD - Grzegorz
 
 ## Front-end
-1. Dodać w navbar: [Marcin]
-   *  **Statistics for products**
-   *  **Statistics for category**
+1. ~~Dodać w navbar: [Marcin]~~
+   *  ~~Statistics for products~~
+   *  ~~Statistics for category~~
 1. ~~Podpiąć back-end CRUD operations do: [Grzegorz]~~
    * ~~Suppliers~~
    * ~~Customers~~
