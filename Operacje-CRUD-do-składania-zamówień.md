@@ -152,7 +152,8 @@ Przykładowe ciało zapytania aktualizującego obecne zamówienie - usunięcie i
 }
 ```
 Zapytanie w języku Cypher:
-![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/UpdateDeleteAddNewProductsV2.png)
+![](https://github.com/gzacharski/AGH-Bazy-danych/blob/main/wiki/images/UpdateOrderInOneQuery.png)
+
 Tok postępowania przy tworzeniu i realizacji zapytania:
 - Wybranie z bazy klienta i istniejące zamówienie o podanych ID
 - Zwrócenie istniejących produktów na zamówieniu do bazy wykorzystując podzapytanie (subquery)
